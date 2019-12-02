@@ -1,1 +1,0 @@
-[IMAGES](https://github.com/danimb98/Pintura-Extravagant/wiki/IMAGES)
