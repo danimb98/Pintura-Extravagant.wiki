@@ -1,1 +1,1 @@
-https://github.com/danimb98/Pintura-Extravagant/blob/master/Pintura_Extravagant_1.png
+![1](https://github.com/danimb98/Pintura-Extravagant/blob/master/Pintura_Extravagant_1.png)
